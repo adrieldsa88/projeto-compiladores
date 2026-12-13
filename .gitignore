@@ -1,0 +1,27 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+
+# Bytecode e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos gerados pelo ANTLR4
+MusicaLexer.py
+MusicaParser.py
+MusicaVisitor.py
+*.jar
+*.interp
+*.tokens
+
+# Arquivos de saída gerados na execução
+*.wav
+*_arvore.txt
+
+# Configurações de IDE e Sistema Operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

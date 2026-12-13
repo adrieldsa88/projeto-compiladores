@@ -1,0 +1,113 @@
+// Tema Principal - The Legend of Zelda (Overworld)
+int andamento = 130;
+string estilo = "8bit";
+
+float semicolcheia = 0.25;
+float tercina = 0.33;
+float colcheia = 0.5;
+float seminima = 1.0;
+float pontuada = 1.5;
+float minima = 2.0;
+
+bpm(andamento);
+instrumento(estilo);
+
+// --- 1. FANFARRA DE ABERTURA ---
+tocar("Bb4", seminima);
+tocar("F4", pontuada);
+tocar("Bb4", colcheia);
+
+// Tercinas ascendentes (Bb4 -> C5 -> D5 -> Eb5)
+tocar("Bb4", tercina);
+tocar("C5", tercina);
+tocar("D5", tercina);
+tocar("Eb5", tercina);
+tocar("F5", minima);
+pausa(colcheia);
+
+// --- 2. TEMA PRINCIPAL (A e A' usando laço e condicional) ---
+int frase = 1;
+while (frase <= 2) {
+    // Subida inicial
+    tocar("F5", colcheia);
+    tocar("F5", tercina);
+    tocar("Gb5", tercina);
+    tocar("Ab5", tercina);
+    tocar("Bb5", minima);
+    pausa(colcheia);
+
+    if (frase == 1) {
+        // Primeira frase: resolução descendente em Fá
+        tocar("Bb5", colcheia);
+        tocar("Bb5", tercina);
+        tocar("Ab5", tercina);
+        tocar("Gb5", tercina);
+        tocar("Ab5", pontuada);
+        tocar("Gb5", colcheia);
+        tocar("F5", minima);
+
+        tocar("F5", seminima);
+        tocar("Eb5", colcheia);
+        tocar("Eb5", colcheia);
+        tocar("F5", colcheia);
+        tocar("Gb5", minima);
+
+        tocar("F5", colcheia);
+        tocar("Eb5", colcheia);
+        tocar("Db5", colcheia);
+        tocar("Db5", colcheia);
+        tocar("Eb5", colcheia);
+        tocar("F5", minima);
+
+        tocar("Eb5", colcheia);
+        tocar("Db5", colcheia);
+        tocar("C5", colcheia);
+        tocar("C5", colcheia);
+        tocar("D5", colcheia);
+        tocar("E5", minima);
+        tocar("G5", seminima);
+        tocar("F5", seminima);
+        pausa(colcheia);
+    } else {
+        // Segunda frase: variação aguda e fechamento triunfal
+        tocar("Bb5", colcheia);
+        tocar("Bb5", tercina);
+        tocar("C6", tercina);
+        tocar("Db6", tercina);
+        tocar("Eb6", minima);
+        pausa(colcheia);
+
+        tocar("Eb6", colcheia);
+        tocar("Eb6", tercina);
+        tocar("Db6", tercina);
+        tocar("C6", tercina);
+        tocar("Db6", pontuada);
+        tocar("C6", colcheia);
+        tocar("Bb5", minima);
+
+        tocar("Bb5", seminima);
+        tocar("Ab5", colcheia);
+        tocar("Ab5", colcheia);
+        tocar("Bb5", colcheia);
+        tocar("C6", minima);
+
+        tocar("Bb5", colcheia);
+        tocar("Ab5", colcheia);
+        tocar("Gb5", seminima);
+        tocar("Ab5", seminima);
+        tocar("Bb5", minima);
+        pausa(colcheia);
+    }
+
+    frase = frase + 1;
+}
+
+// --- 3. ENCERRAMENTO CLÁSSICO ---
+tocar("Bb4", seminima);
+tocar("F4", pontuada);
+tocar("Bb4", colcheia);
+tocar("Bb4", tercina);
+tocar("C5", tercina);
+tocar("D5", tercina);
+tocar("Eb5", tercina);
+tocar("F5", minima);

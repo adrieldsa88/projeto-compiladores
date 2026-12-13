@@ -1,0 +1,17 @@
+int andamento = 120;
+string timbre = "8bit";
+float tempo = 0.5;
+
+bpm(andamento);
+instrumento(timbre);
+
+int i = 1;
+while (i <= 2) {
+    if (i == 1) {
+        tocar("C5", tempo);
+    } else {
+        tocar("G5", tempo * 2);
+    }
+    pausa(0.25);
+    i = i + 1;
+}

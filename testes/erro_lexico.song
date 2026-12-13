@@ -1,0 +1,3 @@
+int bpm_teste = 140;
+bpm(bpm_teste);
+tocar("C5", 0.5) @; // Caractere '@' inválido na linha 3

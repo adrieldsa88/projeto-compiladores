@@ -1,0 +1,2 @@
+int bpm_teste = 140
+bpm(bpm_teste); // Erro sintático: faltou ';' na declaração acima

@@ -1,0 +1,74 @@
+// Tetris Theme (Korobeiniki) - 8-bit
+int andamento = 145;
+string timbre = "8bit";
+
+float semicolcheia = 0.25;
+float colcheia = 0.5;
+float seminima = 1.0;
+float pontuada = 1.5;
+
+bpm(andamento);
+instrumento(timbre);
+
+int ciclo = 1;
+while (ciclo <= 2) {
+    // Parte A
+    tocar("E5", seminima);
+    tocar("B4", colcheia);
+    tocar("C5", colcheia);
+    tocar("D5", seminima);
+    tocar("C5", colcheia);
+    tocar("B4", colcheia);
+
+    tocar("A4", seminima);
+    tocar("A4", colcheia);
+    tocar("C5", colcheia);
+    tocar("E5", seminima);
+    tocar("D5", colcheia);
+    tocar("C5", colcheia);
+
+    tocar("B4", pontuada);
+    tocar("C5", colcheia);
+    tocar("D5", seminima);
+    tocar("E5", seminima);
+
+    tocar("C5", seminima);
+    tocar("A4", seminima);
+    tocar("A4", seminima);
+    pausa(seminima);
+
+    if (ciclo == 1) {
+        // Ponte intermediária na primeira volta
+        pausa(colcheia);
+        tocar("D5", seminima);
+        tocar("F5", colcheia);
+        tocar("A5", seminima);
+        tocar("G5", colcheia);
+        tocar("F5", colcheia);
+
+        tocar("E5", pontuada);
+        tocar("C5", colcheia);
+        tocar("E5", seminima);
+        tocar("D5", colcheia);
+        tocar("C5", colcheia);
+
+        tocar("B4", pontuada);
+        tocar("C5", colcheia);
+        tocar("D5", seminima);
+        tocar("E5", seminima);
+
+        tocar("C5", seminima);
+        tocar("A4", seminima);
+        tocar("A4", seminima);
+        pausa(seminima);
+    } else {
+        // Finalização na segunda volta
+        tocar("E4", seminima * 2);
+        tocar("C4", seminima * 2);
+        tocar("D4", seminima * 2);
+        tocar("B3", seminima * 2);
+        tocar("A3", seminima * 2);
+    }
+
+    ciclo = ciclo + 1;
+}
